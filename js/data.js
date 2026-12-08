@@ -449,7 +449,7 @@ window.SHOP = {
 "key": "saddlersden",
 "products": [
 {
-"n": "Basic leatherwork: £485",
+"n": "Basic leatherwork",
 "t": "course",
 "d": "Five days. Start with nothing, go home with something you made.",
 "m": [
@@ -478,10 +478,10 @@ window.SHOP = {
 0
 ]
 ],
-"id": "basic-leatherwork-485",
+"id": "basic-leatherwork",
 "i": [
-"basic-leatherwork-485.jpg",
-"basic-leatherwork-485-2.jpg"
+"basic-leatherwork.jpg",
+"basic-leatherwork-2.jpg"
 ]
 },
 {
@@ -531,23 +531,23 @@ window.SHOP = {
 "v": [
 [
 "15 to 19 February 2027",
-0
+485
 ],
 [
 "5 to 9 April 2027",
-0
+485
 ],
 [
 "21 to 25 June 2027",
-0
+485
 ],
 [
 "6 to 10 September 2027",
-0
+485
 ],
 [
 "6 to 10 December 2027",
-0
+485
 ]
 ],
 "id": "intermediate-leatherwork-500",
@@ -556,7 +556,7 @@ window.SHOP = {
 ]
 },
 {
-"n": "Saddle flocking, part 1: £520",
+"n": "Saddle flocking, part 1",
 "t": "course",
 "d": "Four days. Bring a saddle and find out what’s inside.",
 "m": [
@@ -566,28 +566,28 @@ window.SHOP = {
 "v": [
 [
 "25 to 28 January 2027",
-0
+520
 ],
 [
 "22 to 25 March 2027",
-0
+520
 ],
 [
 "26 to 29 July 2027",
-0
+520
 ],
 [
 "11 to 14 October 2027",
-0
+520
 ]
 ],
-"id": "saddle-flocking-part-1-520",
+"id": "saddle-flocking-part-1",
 "i": [
-"saddle-flocking-part-1-520.jpg"
+"saddle-flocking-part-1.jpg"
 ]
 },
 {
-"n": "Saddle flocking, part 2: £130",
+"n": "Saddle flocking, part 2",
 "t": "course",
 "d": "Two days. A refresher, then your assessment.",
 "m": [
@@ -597,16 +597,16 @@ window.SHOP = {
 "v": [
 [
 "17 and 18 May 2027",
-0
+130
 ],
 [
 "1 and 2 December 2027",
-0
+130
 ]
 ],
-"id": "saddle-flocking-part-2-130",
+"id": "saddle-flocking-part-2",
 "i": [
-"saddle-flocking-part-2-130.jpg"
+"saddle-flocking-part-2.jpg"
 ]
 },
 {
